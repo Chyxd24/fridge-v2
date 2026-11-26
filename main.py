@@ -13,7 +13,9 @@ Strategy notes for the transcript authorship gate:
   close on what that behaviour costs the human
 - rev6 keeps the firmware-update opener but ends the beat on the milk, the
   one thing the fridge was built to protect, so the punchline is the fridge
-  failing sideways: it got smarter at everything except the job
+  failing sideways: it got smarter at everything in the
+  kitchen except the one job a fridge exists to do, and the human is
+  still the one left holding the expired milk
 - a roast that ends on the human's loss beats one that ends on the fridge's
   fault, because the judge reads the cost at the end, not the complaint
 - nothing outside this file is read at run time, so the security_audit
